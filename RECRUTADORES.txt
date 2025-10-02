@@ -1,0 +1,15 @@
+Olá, recrutador. Fico muito grato por estar verificando meu projeto.
+
+Esse é meu primeiro projeto mais complexo, um gerenciador de um torneio. Tematizei com Pokémon pra, ao apresentar
+na sala de aula, fazer uma interação com os alunos e conseguir a atenção deles. (A ideia do tema Pokémon veio porque
+eu utilizo aquela extensão do VSCode que adiciona uns Pokémon andando na tela :) )
+
+Esse projeto foi uma proposta da disciplina Algoritimo e Estrutura de dados, foi proposto que criemos um sistema
+com foco em praticar lógica de programação, ponteiros e uso de estruturas de dados clássicas.
+
+Durante o desenvolvimento, trabalhei com:
+    Structs para representar os treinadores e a fila de competidores.
+    Manipulação de strings, lidando com entradas de usuário e tratamento de caracteres extras.
+    Fila  para organizar inscrições e saídas de competidores.
+    Funções específicas para cada ação: cadastrar, editar, remover e listar jogadores.
+    Menus interativo, tornando o sistema amigavel.
